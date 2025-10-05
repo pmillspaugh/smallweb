@@ -1,0 +1,62 @@
+/* CSS Reset */
+/* Adapted from https://joshwcomeau.com/css/custom-css-reset */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+/* Styles */
+
+body {
+  max-width: 36rem;
+  margin-inline: auto;
+  font-family: "Iowan Old Style", "Palatino Linotype", "URW Palladio L", P052,
+    serif;
+}
+
+a {
+  background: #fafafa;
+  color: inherit;
+  text-decoration-style: dotted;
+  text-underline-offset: 2px;
+
+  &:hover {
+    background: #fffddd;
+  }
+}
